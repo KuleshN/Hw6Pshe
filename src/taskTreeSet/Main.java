@@ -11,7 +11,7 @@ public class Main {
         someSet.setNewTreeSet(1);
 
         someSet.printTreeSet();
-
+// 3тье задание
         FindFrontier findFrontier = new FindFrontier();
         int number = 4;
         System.out.println("Верхнее число " + findFrontier.setHigher(someSet.getNewTreeSet(), number));
